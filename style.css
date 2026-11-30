@@ -1,0 +1,66 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: gray;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+}
+
+.grid-col-span-2 {
+    grid-column: span 2;
+}
+
+.welcome {
+    background-color: white;
+    padding: 20px;
+}
+
+.movie {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.movie img {
+    width: 100%;
+}
+
+.movie a {
+    color: blue;
+}
+
+.inline-link {
+    color: red;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
